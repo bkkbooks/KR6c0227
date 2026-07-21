@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6c0227_000-X.yaml, hash: 'sha256:16a3a26dd170a12c62f59cf7f947125407efd39d78ca2dcc53529721e61c06c6'}
+  - {seq: 0, filename: KR6c0227_000-X.yaml, hash: 'sha256:d199f74e5dccdb23b03295712021187e61cb73ee4e1696777508c3810ace5479'}
   - {seq: 1, filename: KR6c0227_001-X.yaml, hash: 'sha256:d4c0ceec7ac66a27f71508e67f9c9b302928a2252c77fd05cc848d48ce47a89b'}
   - {seq: 2, filename: KR6c0227_002-X.yaml, hash: 'sha256:c372e0818af038bb260bfd50f5adda5fac0f63c48d070bdb4711751487e52628'}
   - {seq: 3, filename: KR6c0227_003-X.yaml, hash: 'sha256:f2e175275bb8f6bced02a94d33a1dea388831092015be5f9c67705a07b148fb3'}
@@ -27,7 +27,7 @@ assets:
   - {seq: 5, filename: KR6c0227_005-X.yaml, hash: 'sha256:8a3e475b849da52cbd0ef24f14f4d583576652e7144f3e507254f09419acc025'}
   - {seq: 6, filename: KR6c0227_006-X.yaml, hash: 'sha256:d69d59fb3bf075b476c16b3dad9c82a5cd86c01abe5bd9e84f6177c9b013f5a8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6c0227_000-X.markers.yaml, hash: 'sha256:30206af2aa95863ea3e4edc562faefa104f62ee627296e1b75ee097b05f8e710'}
+  - {seq: 0, role: markers, filename: assets/KR6c0227_000-X.markers.yaml, hash: 'sha256:f8c62afc893560904f25842d58fedef29d4e5aabf54d51ad6e1706d7ce061a96'}
   - {seq: 1, role: markers, filename: assets/KR6c0227_001-X.markers.yaml, hash: 'sha256:8d99a0a743a4e4666624e85eac6b50559de854c0b16b7e625a6909b4b043f1a2'}
   - {seq: 2, role: markers, filename: assets/KR6c0227_002-X.markers.yaml, hash: 'sha256:11a1c067dc97ed748803a6e55acaa15d847c29f1abc60ea7065459275189df35'}
   - {seq: 3, role: markers, filename: assets/KR6c0227_003-X.markers.yaml, hash: 'sha256:0f2c5ad3699a13edbcfd73798283ce479859b216dc872c198f82c10af7698065'}
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0227_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 448-A
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0227_X_000-mulu-2
     span:
-    - front
+    - body
     - 104
     - 104
   label: No. 448-B 大般若經通關法序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0227_X_000-mulu-3
     span:
-    - front
+    - body
     - 627
     - 627
   label: No. 448-C 大般若經關法讚
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0227_X_000-mulu-4
     span:
-    - front
+    - body
     - 939
     - 939
   label: 大般若波羅蜜多經關法
@@ -1875,4 +1875,4 @@ table_of_contents:
   label: No. 448-F
   type: mulu
   level: 1
-hash: sha256:f147ae92af51f8e00fd39f3cc1cccd1f8191682a707f322ce253f6720cbfa5c2
+hash: sha256:83bb4608b4a65cf5d1246604dc6661746757e1895832a80be4fe7794070b1ed7
